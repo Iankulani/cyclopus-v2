@@ -1,9 +1,7 @@
 # cyclopus-v2
-
-Cyclopus
-
-
-#  CYCLOPUS - Cybersecurity Command & Control Platform
+<div align="center">
+<img width="350" height="350" alt="octopus2" src="https://github.com/user-attachments/assets/c3f99d7b-c3b0-485f-9e94-59528ae4626f" />
+</div>
 
 
 
