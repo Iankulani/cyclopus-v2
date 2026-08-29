@@ -50,4 +50,74 @@ docker-compose up -d
 # Run CYCLOPUS
 ```bash
 docker exec -it cyclopus-security-platform python3 cyclopus.py
-``
+```
+
+
+
+# Linux/macOS
+
+# Install
+```bash
+chmod +x install.sh
+./install.sh
+```
+# Run
+```bash
+python3 cyclopus.py
+```
+
+# Windows
+
+# Run as Administrator
+```bash
+install.bat
+```
+# Or using PowerShell
+```bash
+.\install.ps1 -InstallTools
+```
+
+# 🎮 Quick Start Commands
+
+# Show help
+```bash
+help
+```
+# Ping a target
+```bash
+ping 127.0.0.1
+```
+
+# Quick port scan
+```bash
+nmap_quick 192.168.1.1
+```
+
+# Generate phishing link
+```bash
+phish_facebook
+```
+
+# Start keylogger (Press F10 to stop)
+```bash
+keylogger_start
+```
+
+# Start DOS attack
+```bash
+dos_syn 192.168.1.100 80 30 100
+```
+
+# Crack a hash
+```bash
+crack md5 5f4dcc3b5aa765d61d8327deb882cf99
+```
+# Generate PDF report
+```bash
+report_generate "Security Scan" "Scan results..."
+```
+# Start ARP spoofing
+
+```bash
+arp_spoof 192.168.1.100 192.168.1.1
+```
