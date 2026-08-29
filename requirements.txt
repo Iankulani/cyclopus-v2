@@ -1,0 +1,83 @@
+# CYCLOPUS Core Requirements
+# Cybersecurity Command & Control Platform v2.0.0
+
+# Core
+requests>=2.31.0
+psutil>=5.9.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
+tabulate>=0.9.0
+
+# Cryptography
+cryptography>=41.0.0
+pycryptodome>=3.19.0
+
+# SSH
+paramiko>=3.3.0
+
+# Discord
+discord.py>=2.3.0
+
+# Telegram
+telethon>=1.34.0
+
+# Slack
+slack-sdk>=3.27.0
+slack-bolt>=1.18.0
+
+# Web Framework
+Flask>=3.0.0
+Flask-SocketIO>=5.3.0
+Flask-CORS>=4.0.0
+python-socketio>=5.9.0
+eventlet>=0.33.0
+
+# Network
+scapy>=2.5.0
+dnspython>=2.4.0
+netifaces>=0.11.0
+whois>=0.9.3
+pyshorteners>=1.0.1
+
+# QR Code
+qrcode>=7.4.2
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+numpy>=1.24.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Keylogger
+pynput>=1.7.6
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+pygetwindow>=0.0.9
+
+# Web Scraping & Parsing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Email
+smtplib>=0.0.1
+email-validator>=2.1.0
+
+# Google APIs
+google-api-python-client>=2.95.0
+google-auth-oauthlib>=1.1.0
+httplib2>=0.22.0
+
+# WhatsApp
+pywhatkit>=5.4
+
+# YAML Support
+PyYAML>=6.0
+
+# Additional Utilities
+tqdm>=4.66.0
+rich>=13.6.0
+click>=8.1.0
+termcolor>=2.3.0
+pyfiglet>=1.0.2
