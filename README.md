@@ -90,7 +90,6 @@ ping 127.0.0.1
 ```bash
 nmap_quick 192.168.1.1
 ```
-
 # Generate phishing link
 ```bash
 phish_facebook
