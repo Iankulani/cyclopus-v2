@@ -99,12 +99,10 @@ phish_facebook
 ```bash
 keylogger_start
 ```
-
 # Start DOS attack
 ```bash
 dos_syn 192.168.1.100 80 30 100
 ```
-
 # Crack a hash
 ```bash
 crack md5 5f4dcc3b5aa765d61d8327deb882cf99
@@ -118,9 +116,6 @@ report_generate "Security Scan" "Scan results..."
 ```bash
 arp_spoof 192.168.1.100 192.168.1.1
 ```
-
-
-
 # 📚 Documentation
 Official Cyclopus Documentation
 https://iankulani.github.io/Cyclopus-Doc/
